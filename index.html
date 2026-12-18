@@ -10,6 +10,7 @@
          margin: 0 auto; padding: 2rem 1.25rem 4rem; }
   h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 .25rem; }
   h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; color: var(--accent); }
+  h3 { font-size: 1rem; margin: 1.25rem 0 .4rem; }
   @media (prefers-color-scheme: dark) { h2 { color: #8FB4E3; } }
   .meta { opacity: .7; margin: 0 0 1.5rem; }
   nav a { margin-right: 1rem; }
@@ -25,32 +26,35 @@
 
 <section id="cs" lang="cs">
 <h1>BizZoom Calendar – Zásady ochrany osobních údajů</h1>
-<p class="meta">Účinné od 2. 12. 2026</p>
+<p class="meta">Účinné od 18. 12. 2026</p>
 
-<p class="lead">BizZoom Calendar nesbírá ani neodesílá na žádný server vývojáře žádné osobní údaje. Pracuje jen s kalendářem uloženým ve vašem telefonu.</p>
+<p class="lead">BizZoom Calendar nesbírá ani neodesílá na žádný server vývojáře žádné osobní údaje. Pracuje jen s kalendářem uloženým ve vašem telefonu nebo počítači.</p>
 
 <h2>Kdo za aplikaci odpovídá</h2>
-<p>Tyto zásady platí pro aplikaci BizZoom Calendar pro Android (identifikátor balíčku <code>cz.bizzoom.calendar</code>). Vývojářem a správcem je RadOne, kontakt: <a href="mailto:radone@post.cz">radone@post.cz</a>.</p>
+<p>Tyto zásady platí pro aplikaci BizZoom Calendar pro Android, iPhone a Mac (identifikátor aplikace <code>cz.bizzoom.calendar</code>). Vývojářem a správcem je RadOne, kontakt: <a href="mailto:radone@post.cz">radone@post.cz</a>.</p>
 
 <h2>Jaká data aplikace používá</h2>
-<p>Všechna data zůstávají v telefonu. Aplikace je čte a mění jen tehdy, když ji používáte.</p>
+<p>Všechna data zůstávají ve vašem zařízení. Aplikace je čte a mění jen tehdy, když ji používáte.</p>
 <table>
 <tr><th>Data</th><th>K čemu slouží</th><th>Kde jsou uložena</th></tr>
-<tr><td>Události kalendáře (název, čas, místo, popis, připomenutí, opakování)</td><td>zobrazení týdne, vytvoření, úprava a smazání události</td><td>v systémovém kalendáři telefonu</td></tr>
-<tr><td>Seznam kalendářů a účtů (název, e-mail účtu, barva)</td><td>výběr zobrazených kalendářů, organizátor pozvánky</td><td>v systémovém kalendáři telefonu</td></tr>
-<tr><td>E-mailové adresy účastníků</td><td>pozvání účastníků na událost, zobrazení jejich odpovědí</td><td>v systémovém kalendáři telefonu</td></tr>
+<tr><td>Události kalendáře (název, čas, místo, popis, připomenutí, opakování)</td><td>zobrazení týdne, vytvoření, úprava a smazání události</td><td>v systémovém kalendáři zařízení</td></tr>
+<tr><td>Seznam kalendářů a účtů (název, e-mail účtu, barva)</td><td>výběr zobrazených kalendářů, organizátor pozvánky</td><td>v systémovém kalendáři zařízení</td></tr>
+<tr><td>E-mailové adresy účastníků</td><td>zobrazení účastníků a jejich odpovědí; na Androidu také pozvání účastníků</td><td>v systémovém kalendáři zařízení</td></tr>
 <tr><td>Nastavení aplikace (písmo, barvy, pohled, zobrazené kalendáře, události mezi svátky)</td><td>přizpůsobení vzhledu</td><td>jen v soukromé paměti aplikace</td></tr>
 </table>
 <p>Aplikace nepoužívá polohu, kontakty, fotoaparát ani identifikátory zařízení či reklamy. K mikrofonu sama nepřistupuje – diktování zajišťuje systémová služba (viz níže).</p>
 
 <h2>Oprávnění</h2>
-<p>Aplikace žádá jen o dvě oprávnění a bez nich nemůže fungovat. Udělit nebo odebrat je můžete kdykoli v Nastavení Androidu → Aplikace → BizZoom Calendar → Oprávnění.</p>
+<p>Aplikace potřebuje přístup ke kalendáři a bez něj nemůže fungovat. Sama se nepřipojuje k internetu.</p>
+<h3>Android</h3>
+<p>Aplikace žádá o dvě oprávnění. Udělit nebo odebrat je můžete kdykoli v Nastavení Androidu → Aplikace → BizZoom Calendar → Oprávnění. Oprávnění k přístupu na internet aplikace nemá.</p>
 <table>
 <tr><th>Oprávnění</th><th>Proč je potřeba</th></tr>
 <tr><td>Číst kalendář (<code>READ_CALENDAR</code>)</td><td>zobrazení událostí ze všech kalendářů v telefonu (Google, Exchange, místní)</td></tr>
 <tr><td>Zapisovat do kalendáře (<code>WRITE_CALENDAR</code>)</td><td>vytvoření, úprava a smazání událostí, připomenutí a účastníků</td></tr>
 </table>
-<p>Aplikace nemá oprávnění k přístupu na internet.</p>
+<h3>iPhone a Mac</h3>
+<p>Aplikace žádá o plný přístup ke kalendářům: čte události ze všech kalendářů v zařízení (Google, Exchange, iCloud, místní) a vytváří, upravuje a maže události a připomenutí. Přístup povolíte nebo odeberete kdykoli na iPhonu v Nastavení → Soukromí a zabezpečení → Kalendáře, na Macu v Nastavení systému → Soukromí a zabezpečení → Kalendáře.</p>
 
 <h2>Co aplikace nedělá</h2>
 <ul>
@@ -60,30 +64,30 @@
 <li>Data neprodává, nepronajímá ani nepoužívá k profilování či reklamě.</li>
 </ul>
 
-<h2>Kdy data opouštějí telefon</h2>
-<p>Sama aplikace nic neodesílá. Data mohou telefon opustit jen těmito cestami a pokaždé z vašeho rozhodnutí:</p>
+<h2>Kdy data opouštějí zařízení</h2>
+<p>Sama aplikace nic neodesílá. Data mohou zařízení opustit jen těmito cestami a pokaždé z vašeho rozhodnutí:</p>
 <ul>
-<li><strong>Synchronizace účtu.</strong> Změny v kalendáři Google nebo Exchange přenáší na server systémový účet v telefonu, ne aplikace. Na data se pak vztahují zásady poskytovatele účtu, například <a href="https://policies.google.com/privacy">Zásady ochrany soukromí Google</a> nebo zásady vaší organizace. Kalendář „Jen v telefonu“ se nesynchronizuje.</li>
-<li><strong>Pozvánky účastníkům.</strong> Když na událost pozvete účastníky, aplikace se před uložením zeptá, zda pozvánky odeslat. Server vašeho účtu pak zadaným adresám pošle název, čas, místo a popis události.</li>
-<li><strong>Diktování.</strong> Když klepnete na mikrofon, nahrávání a převod řeči na text provádí systémová služba rozpoznávání řeči v telefonu (obvykle Google). Aplikace zvuk nezískává ani neukládá, dostane jen výsledný text, který vloží do formuláře. Zpracování řeči se řídí zásadami poskytovatele služby, například <a href="https://policies.google.com/privacy">Zásadami ochrany soukromí Google</a>.</li>
-<li><strong>Otevření adresy v mapách.</strong> Po klepnutí na „Otevřít v Google Mapách“ se adresa události předá mapové aplikaci nebo prohlížeči. Další zpracování se řídí zásadami té aplikace.</li>
+<li><strong>Synchronizace účtu.</strong> Změny v kalendáři Google, Exchange nebo iCloud přenáší na server systémový účet v zařízení, ne aplikace. Na data se pak vztahují zásady poskytovatele účtu, například <a href="https://policies.google.com/privacy">Zásady ochrany soukromí Google</a>, <a href="https://www.apple.com/legal/privacy/">Zásady ochrany soukromí Apple</a> nebo zásady vaší organizace. Místní kalendář jen v zařízení se nesynchronizuje.</li>
+<li><strong>Pozvánky účastníkům (Android).</strong> Když na událost pozvete účastníky, aplikace se před uložením zeptá, zda pozvánky odeslat. Server vašeho účtu pak zadaným adresám pošle název, čas, místo a popis události. Na iPhonu a Macu aplikace účastníky jen zobrazuje a žádné pozvánky neposílá.</li>
+<li><strong>Diktování.</strong> Na Androidu po klepnutí na mikrofon provádí nahrávání a převod řeči na text systémová služba rozpoznávání řeči v telefonu (obvykle Google). Na iPhonu a Macu aplikace vlastní diktování nemá; můžete použít diktování systémové klávesnice od Applu. Aplikace zvuk nezískává ani neukládá, dostane jen výsledný text. Zpracování řeči se řídí zásadami poskytovatele služby, například <a href="https://policies.google.com/privacy">Zásadami ochrany soukromí Google</a> nebo <a href="https://www.apple.com/legal/privacy/">Zásadami ochrany soukromí Apple</a>.</li>
+<li><strong>Otevření adresy v mapách.</strong> Po klepnutí na otevření v mapách se adresa události předá mapové aplikaci (Google Mapy, na iPhonu a Macu také Apple Mapy) nebo prohlížeči. Další zpracování se řídí zásadami té aplikace.</li>
 </ul>
 
 <h2>Uložení, záloha a smazání dat</h2>
 <ul>
-<li>Události, připomenutí a účastníci jsou v systémovém kalendáři telefonu. Smažete je v aplikaci, v jiné kalendářové aplikaci nebo u poskytovatele účtu.</li>
-<li>Nastavení aplikace leží jen v její soukromé paměti. Nezálohuje se do cloudu ani se nepřenáší na nový telefon.</li>
+<li>Události, připomenutí a účastníci jsou v systémovém kalendáři zařízení. Smažete je v aplikaci, v jiné kalendářové aplikaci nebo u poskytovatele účtu.</li>
+<li>Nastavení aplikace leží jen v její soukromé paměti. Na Androidu se nezálohuje do cloudu ani se nepřenáší na nový telefon. Na iPhonu a Macu je součástí běžné zálohy zařízení (iCloud nebo záloha v počítači), pokud ji máte zapnutou; aplikace sama je nikam neodesílá.</li>
 <li>Odinstalováním aplikace se její nastavení smaže. Události v kalendáři zůstanou.</li>
 </ul>
 
 <h2>Vaše práva</h2>
-<p>Podle obecného nařízení o ochraně osobních údajů (GDPR) máte právo na přístup k údajům, jejich opravu, výmaz a omezení zpracování. Protože vývojář k vašim údajům nemá přístup, uplatníte tato práva přímo v telefonu nebo u poskytovatele kalendářového účtu. Máte také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
+<p>Podle obecného nařízení o ochraně osobních údajů (GDPR) máte právo na přístup k údajům, jejich opravu, výmaz a omezení zpracování. Protože vývojář k vašim údajům nemá přístup, uplatníte tato práva přímo v zařízení nebo u poskytovatele kalendářového účtu. Máte také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
 
 <h2>Děti</h2>
 <p>Aplikace není určena dětem do 13 let a vědomě od nich žádné údaje nesbírá.</p>
 
 <h2>Změny zásad</h2>
-<p>Při změně způsobu práce s daty se tyto zásady aktualizují a změní se datum účinnosti nahoře. Podstatné změny budou uvedeny i v popisu aktualizace v Google Play.</p>
+<p>Při změně způsobu práce s daty se tyto zásady aktualizují a změní se datum účinnosti nahoře. Podstatné změny budou uvedeny i v popisu aktualizace v Google Play a App Storu.</p>
 
 <h2>Kontakt</h2>
 <p>Dotazy k těmto zásadám posílejte na <a href="mailto:radone@post.cz">radone@post.cz</a>.</p>
@@ -93,32 +97,35 @@
 
 <section id="en" lang="en">
 <h1>BizZoom Calendar – Privacy Policy</h1>
-<p class="meta">Effective December 2, 2026</p>
+<p class="meta">Effective December 18, 2026</p>
 
-<p class="lead">BizZoom Calendar does not collect personal data and sends nothing to any server run by the developer. It works only with the calendar stored on your phone.</p>
+<p class="lead">BizZoom Calendar does not collect personal data and sends nothing to any server run by the developer. It works only with the calendar stored on your phone or computer.</p>
 
 <h2>Who is responsible</h2>
-<p>This policy applies to the BizZoom Calendar app for Android (package <code>cz.bizzoom.calendar</code>). The developer and controller is RadOne, contact: <a href="mailto:radone@post.cz">radone@post.cz</a>.</p>
+<p>This policy applies to the BizZoom Calendar app for Android, iPhone and Mac (app identifier <code>cz.bizzoom.calendar</code>). The developer and controller is RadOne, contact: <a href="mailto:radone@post.cz">radone@post.cz</a>.</p>
 
 <h2>Data the app uses</h2>
-<p>All data stays on your phone. The app reads and changes it only while you use it.</p>
+<p>All data stays on your device. The app reads and changes it only while you use it.</p>
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Where it is stored</th></tr>
-<tr><td>Calendar events (title, time, location, description, reminders, recurrence)</td><td>showing the week; creating, editing and deleting events</td><td>the phone's system calendar</td></tr>
-<tr><td>Calendars and accounts (name, account email, color)</td><td>choosing which calendars to show; organizer of invitations</td><td>the phone's system calendar</td></tr>
-<tr><td>Attendee email addresses</td><td>inviting attendees and showing their responses</td><td>the phone's system calendar</td></tr>
+<tr><td>Calendar events (title, time, location, description, reminders, recurrence)</td><td>showing the week; creating, editing and deleting events</td><td>the device's system calendar</td></tr>
+<tr><td>Calendars and accounts (name, account email, color)</td><td>choosing which calendars to show; organizer of invitations</td><td>the device's system calendar</td></tr>
+<tr><td>Attendee email addresses</td><td>showing attendees and their responses; on Android also inviting attendees</td><td>the device's system calendar</td></tr>
 <tr><td>App settings (font, colors, view, shown calendars, events shown among holidays)</td><td>customizing the look</td><td>the app's private storage only</td></tr>
 </table>
 <p>The app does not use location, contacts, camera, or device or advertising identifiers. It does not access the microphone itself – dictation is handled by a system service (see below).</p>
 
 <h2>Permissions</h2>
-<p>The app requests two permissions and cannot work without them. You can grant or revoke them at any time in Android Settings → Apps → BizZoom Calendar → Permissions.</p>
+<p>The app needs access to your calendars and cannot work without it. It does not connect to the internet itself.</p>
+<h3>Android</h3>
+<p>The app requests two permissions. You can grant or revoke them at any time in Android Settings → Apps → BizZoom Calendar → Permissions. The app has no permission to access the internet.</p>
 <table>
 <tr><th>Permission</th><th>Why it is needed</th></tr>
 <tr><td>Read calendar (<code>READ_CALENDAR</code>)</td><td>showing events from all calendars on the phone (Google, Exchange, local)</td></tr>
 <tr><td>Write calendar (<code>WRITE_CALENDAR</code>)</td><td>creating, editing and deleting events, reminders and attendees</td></tr>
 </table>
-<p>The app has no permission to access the internet.</p>
+<h3>iPhone and Mac</h3>
+<p>The app requests full access to your calendars: it reads events from all calendars on the device (Google, Exchange, iCloud, local) and creates, edits and deletes events and reminders. You can allow or revoke access at any time on iPhone in Settings → Privacy &amp; Security → Calendars, and on Mac in System Settings → Privacy &amp; Security → Calendars.</p>
 
 <h2>What the app does not do</h2>
 <ul>
@@ -128,30 +135,30 @@
 <li>It does not sell or rent data or use it for profiling or advertising.</li>
 </ul>
 
-<h2>When data leaves the phone</h2>
-<p>The app itself sends nothing. Data can leave the phone only in these ways, each at your choice:</p>
+<h2>When data leaves the device</h2>
+<p>The app itself sends nothing. Data can leave the device only in these ways, each at your choice:</p>
 <ul>
-<li><strong>Account sync.</strong> Changes to a Google or Exchange calendar are sent to the server by the phone's system account, not by the app. That data is governed by the account provider's policy, such as the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> or your organization's policy. A phone-only calendar is not synced.</li>
-<li><strong>Invitations to attendees.</strong> When you invite attendees, the app asks before saving whether to send the invitations. Your account's server then sends the event title, time, location and description to those addresses.</li>
-<li><strong>Dictation.</strong> When you tap the microphone, recording and speech-to-text are done by the phone's system speech recognition service (usually Google). The app neither receives nor stores any audio; it only gets the resulting text and puts it into the form. Speech processing is governed by the service provider's policy, such as the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
-<li><strong>Opening an address in maps.</strong> Tapping “Open in Google Maps” passes the event's address to a maps app or browser, whose own policy then applies.</li>
+<li><strong>Account sync.</strong> Changes to a Google, Exchange or iCloud calendar are sent to the server by the device's system account, not by the app. That data is governed by the account provider's policy, such as the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> or your organization's policy. A local, device-only calendar is not synced.</li>
+<li><strong>Invitations to attendees (Android).</strong> When you invite attendees, the app asks before saving whether to send the invitations. Your account's server then sends the event title, time, location and description to those addresses. On iPhone and Mac the app only shows attendees and sends no invitations.</li>
+<li><strong>Dictation.</strong> On Android, when you tap the microphone, recording and speech-to-text are done by the phone's system speech recognition service (usually Google). On iPhone and Mac the app has no dictation of its own; you can use the system keyboard's dictation by Apple. The app neither receives nor stores any audio; it only gets the resulting text. Speech processing is governed by the service provider's policy, such as the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> or the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
+<li><strong>Opening an address in maps.</strong> Opening an event's address in maps passes it to a maps app (Google Maps, and on iPhone and Mac also Apple Maps) or a browser, whose own policy then applies.</li>
 </ul>
 
 <h2>Storage, backup and deletion</h2>
 <ul>
-<li>Events, reminders and attendees are kept in the phone's system calendar. Delete them in the app, in another calendar app or with your account provider.</li>
-<li>App settings stay in the app's private storage. They are not backed up to the cloud or transferred to a new phone.</li>
+<li>Events, reminders and attendees are kept in the device's system calendar. Delete them in the app, in another calendar app or with your account provider.</li>
+<li>App settings stay in the app's private storage. On Android they are not backed up to the cloud or transferred to a new phone. On iPhone and Mac they are part of the regular device backup (iCloud or a computer backup) if you have it turned on; the app itself sends them nowhere.</li>
 <li>Uninstalling the app deletes its settings. Calendar events remain.</li>
 </ul>
 
 <h2>Your rights</h2>
-<p>Under the GDPR you have the right to access, correct, erase and restrict the processing of your data. Because the developer has no access to your data, you exercise these rights directly on your phone or with your calendar account provider. You may also lodge a complaint with a data protection authority, in the Czech Republic the <a href="https://uoou.gov.cz">ÚOOÚ</a>.</p>
+<p>Under the GDPR you have the right to access, correct, erase and restrict the processing of your data. Because the developer has no access to your data, you exercise these rights directly on your device or with your calendar account provider. You may also lodge a complaint with a data protection authority, in the Czech Republic the <a href="https://uoou.gov.cz">ÚOOÚ</a>.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and does not knowingly collect data from them.</p>
 
 <h2>Changes to this policy</h2>
-<p>If the way the app handles data changes, this policy will be updated along with the effective date at the top. Significant changes will also be noted in the Google Play release notes.</p>
+<p>If the way the app handles data changes, this policy will be updated along with the effective date at the top. Significant changes will also be noted in the Google Play and App Store release notes.</p>
 
 <h2>Contact</h2>
 <p>Send questions about this policy to <a href="mailto:radone@post.cz">radone@post.cz</a>.</p>
